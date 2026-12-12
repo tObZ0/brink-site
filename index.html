@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$BRINK</title>
+<meta name="claude:search" content="Landing site for $BRINK, a Robinhood Chain meme token launched on Pons, whose lore is the word 'brink' in Bitcoin's genesis block message and the Robin Hood legend. A full-width sunset cliff scene with a gold coin teetering on the edge, a contract address box with copy and buy buttons, a board of pinned receipts showing everywhere the line was written, and how-to-buy steps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#e8291c;--deep:#7a0f0a;--rock:#140d0c;--gold:#f7b500;--bg:light-dark(#fff,#140d0c);--ink:light-dark(#140d0c,#f6efe9);--dim:light-dark(#5d5350,#b6a9a3);--card:light-dark(#fff,#211715);--line:light-dark(#ecdcd7,#3a2a27)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,52px);margin-bottom:14px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,.btn{font:700 16px Inter,system-ui,sans-serif;min-height:48px;padding:0 22px;border:0;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+nav{position:sticky;top:0;z-index:9;background:var(--rock);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px}
+.logo{font-size:24px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:34px;height:34px}
+nav .links{display:flex;gap:22px;margin-left:auto;align-items:center}
+nav .links a:not(.btn){text-decoration:none;font-weight:600;font-size:15px;opacity:.85}
+nav .links a:not(.btn):hover{opacity:1;color:var(--gold)}
+.btn.gold{background:var(--gold);color:var(--rock)}
+.btn.gold:hover{background:#fff}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.btn.ghost:hover{background:#fff;color:var(--rock)}
+
+.hero{position:relative;min-height:min(92vh,860px);background:#3a0a12;color:#fff;overflow:hidden;display:flex}
+.scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.htxt{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:clamp(36px,7vh,80px) max(5vw,16px) 0;align-self:flex-start}
+.hero h1{font-size:clamp(64px,11vw,150px);letter-spacing:-.02em;text-shadow:0 6px 30px rgba(40,0,0,.35)}
+.hero .sub{font:400 clamp(24px,3.2vw,40px)/1.1 "Archivo Black",Impact,sans-serif;margin:6px 0 16px}
+.hero p{font-size:clamp(17px,1.6vw,19px);max-width:46ch;opacity:.95}
+.hero mark{background:var(--gold);color:var(--rock);padding:0 .2em;border-radius:5px;font-weight:700}
+.ca{margin:20px 0 14px;background:rgba(20,8,8,.55);border-radius:16px;padding:8px 8px 8px 18px;display:flex;align-items:center;gap:12px;width:min(100%,520px)}
+.ca .l{font-size:13px;opacity:.75;display:block}
+.ca code{font-size:15px;word-break:break-all;display:block}
+.ca button{background:#fff;color:var(--rock);margin-left:auto;flex:none}
+.ca button:hover{background:var(--gold)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.coin{transform-box:view-box;transform-origin:1180px 640px;animation:teeter 3.4s ease-in-out infinite}
+@keyframes teeter{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(7deg)}}
+@media(max-width:700px){.hero{min-height:880px}}
+@media(max-width:900px){.birds{display:none}}
+.ticker{background:var(--rock);color:var(--gold);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:"Archivo Black",Impact,sans-serif;font-size:20px}
+.ticker div{display:inline-block;animation:run 40s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+
+.lore .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.line{font:400 clamp(24px,3vw,36px)/1.2 "Archivo Black",Impact,sans-serif}
+.line mark,.clip mark{background:var(--red);color:#fff;padding:0 .15em;border-radius:4px}
+.words{display:grid;gap:10px}
+.word{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:600}
+.word b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:22px}
+.word span{color:var(--dim)}
+.word.hot{background:var(--red);border-color:var(--red);color:#fff}
+.word.hot span{color:#fff}
+
+.receipts{background:light-dark(#f7ece8,#1c1312)}
+.board{columns:3 300px;column-gap:20px;margin-top:28px}
+.clip{break-inside:avoid;margin:0 0 20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 8px 20px rgba(60,10,5,.08);position:relative;transform:rotate(var(--r,0deg));transition:transform .2s}
+.clip:hover{transform:rotate(0) scale(1.02)}
+.clip::before{content:"";position:absolute;top:-9px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--red);box-shadow:inset -3px -3px 0 rgba(0,0,0,.25)}
+.clip .k{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--dim);margin-bottom:10px}
+.clip .k i{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:13px;background:var(--rock)}
+.clip q{display:block;quotes:none;font-size:16px;line-height:1.5}
+.clip .code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;background:light-dark(#f6efed,#140d0c);border-radius:8px;padding:10px;overflow-x:auto;white-space:pre}
+.clip .code mark{border-radius:2px}
+.clip a{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--red)}
+
+.buy{background:var(--rock);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}
+.step{background:#211715;border-radius:16px;padding:22px}
+.step b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:44px;color:var(--gold);display:block;line-height:1}
+.step h3{font-size:20px;margin:10px 0 6px}
+.step p{opacity:.8;font-size:15px;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:10px}
+.facts div{border-top:2px solid #3a2a27;padding-top:12px}
+.facts span{font-size:14px;opacity:.7;display:block}
+.facts strong{font:400 22px "Archivo Black",Impact,sans-serif}
+
+footer{background:var(--deep);color:#fff;font-size:14px}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+footer p{max-width:80ch;opacity:.85;margin:0}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--gold);color:var(--rock);font-weight:700;padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.toast.on{opacity:1}
+@media(max-width:860px){.lore .wrap{grid-template-columns:minmax(0,1fr)}nav .links a:not(.btn){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#e8291c"/><path d="M2 70 L58 70 L52 100 L2 100Z" fill="#140d0c"/><g transform="rotate(14 62 48)"><circle cx="62" cy="48" r="20" fill="#f7b500"/><circle cx="62" cy="48" r="14" fill="none" stroke="#c98a00" stroke-width="3"/><text x="62" y="56" text-anchor="middle" font-family="Archivo Black,Impact,sans-serif" font-size="22" fill="#140d0c">B</text></g></svg>$BRINK</a>
+  <div class="links">
+    <a href="#lore">Lore</a><a href="#receipts">Receipts</a><a href="#buy">How to buy</a>
+    <a class="btn ghost" id="xlink" href="https://x.com" rel="noopener">X</a>
+    <a class="btn gold" data-buy href="#buy" rel="noopener">Buy</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <svg class="scene" id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a12"/><stop offset=".35" stop-color="#a3161a"/><stop offset=".62" stop-color="#ef3b1d"/><stop offset=".8" stop-color="#ff8a3a"/></linearGradient>
+      <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1b8"/><stop offset=".45" stop-color="#ffc35a"/><stop offset="1" stop-color="#ff8a3a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a3a" stop-opacity="0"/><stop offset="1" stop-color="#ffb063" stop-opacity=".55"/></linearGradient>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe07a"/><stop offset=".5" stop-color="#f7b500"/><stop offset="1" stop-color="#c98500"/></linearGradient>
+      <linearGradient id="rock" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d0807"/><stop offset="1" stop-color="#1e1311"/></linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <circle cx="1370" cy="640" r="330" fill="url(#sun)"/>
+    <circle cx="1370" cy="640" r="120" fill="#ffe6a3"/>
+    <path d="M0 640 Q180 590 360 625 T760 610 T1160 640 T1600 615 L1600 900 L0 900Z" fill="#c2331c" opacity=".55"/>
+    <path d="M0 700 Q260 650 520 690 T1040 680 T1600 700 L1600 900 L0 900Z" fill="#7d1610" opacity=".8"/>
+    <path d="M1100 760 Q1300 730 1600 750 L1600 900 L1100 900Z" fill="#4a0b08"/>
+    <rect y="600" width="1600" height="300" fill="url(#haze)"/>
+    <g class="birds" fill="#2a0806" opacity=".7"><path d="M980 300 q10 -9 20 0 q10 -9 20 0" stroke="#2a0806" stroke-width="3" fill="none"/><path d="M1040 260 q8 -7 16 0 q8 -7 16 0" stroke="#2a0806" stroke-width="3" fill="none"/><path d="M920 350 q7 -6 14 0 q7 -6 14 0" stroke="#2a0806" stroke-width="3" fill="none"/></g>
+    <path d="M0 640 L1150 640 Q1175 642 1186 656 L1174 700 L1196 742 L1168 790 L1190 840 L1172 900 L0 900Z" fill="url(#rock)"/>
+    <path d="M0 640 L1150 640 Q1175 642 1186 656 L0 660Z" fill="#3a2421"/>
+    <path d="M1100 660 L1186 656 L1174 700 L1150 690Z" fill="#2a1a17"/>
+    <path d="M0 700 L600 690 M200 760 L900 750 M0 820 L700 830" stroke="#241614" stroke-width="3"/>
+    <ellipse cx="1176" cy="642" rx="70" ry="7" fill="#000" opacity=".45"/>
+    <g class="arrow"><line x1="1046" y1="646" x2="1090" y2="572" stroke="#6b4420" stroke-width="6" stroke-linecap="round"/><path d="M1090 572 l-4 -24 l14 18z M1084 582 l-4 -24 l14 18z" fill="#f6efe9"/><path d="M1090 572 l18 -10 l-6 22z M1084 582 l18 -10 l-6 22z" fill="#e8291c"/></g>
+    <g class="coin">
+      <circle cx="1188" cy="558" r="84" fill="url(#gold)"/>
+      <circle cx="1188" cy="558" r="66" fill="none" stroke="#a86d00" stroke-width="8"/>
+      <path d="M1130 515 A72 72 0 0 1 1240 508" fill="none" stroke="#fff6cf" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+      <text x="1188" y="592" text-anchor="middle" font-family="Archivo Black,Impact,sans-serif" font-size="96" fill="#140d0c">B</text>
+    </g>
+  </svg>
+  <div class="htxt">
+    <h1>$BRINK</h1>
+    <div class="sub">Born on the brink. Living on Robinhood.</div>
+    <p>Block 0, 3 January 2009: "Chancellor on <mark>brink</mark> of second bailout for banks." Satoshi wrote that the banks were getting rescued again. Robin Hood never rescued a bank. $BRINK lives on Robinhood Chain.</p>
+    <div class="ca">
+      <div><span class="l">Contract address (Robinhood Chain)</span><code class="mono" id="ca">Launching on Pons</code></div>
+      <button id="copyca" type="button">Copy</button>
+    </div>
+    <div class="cta">
+      <a class="btn gold" data-buy href="#buy" rel="noopener">Buy on Pons</a>
+      <a class="btn ghost" id="xlink2" href="https://x.com" rel="noopener">Follow on X</a>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="lore band" id="lore"><div class="wrap">
+  <div>
+    <h2>He told you where it came from.</h2>
+    <p>Every Bitcoin block starts with a coinbase transaction, and miners can write anything in it. In block 0, Satoshi wrote the front-page headline of that morning's Times. It proves the block wasn't mined before that day. It also says why Bitcoin exists.</p>
+    <p class="line">"The Times 03/Jan/2009 Chancellor on <mark>brink</mark> of second bailout for banks"</p>
+    <p>Read the sentence word by word. Every word belongs to the old system, except one.</p>
+    <h3 style="font-size:clamp(24px,3vw,32px);margin:28px 0 10px">Then the legend picked a side.</h3>
+    <p>In 2009 the banks got bailed out with everyone else's money. Robin Hood is the oldest story about the opposite: take it back from the ones who got rescued and hand it to everyone else. Bitcoin was born on the brink. $BRINK lives on Robinhood Chain, which is where that story belongs.</p>
+  </div>
+  <div class="words" id="words"></div>
+</div></section>
+
+<section class="receipts band" id="receipts"><div class="wrap">
+  <h2>The receipts</h2>
+  <p>Everywhere the line was written down, from the chain itself to the people still talking about it. Tap a source to check it.</p>
+  <div class="board" id="board"></div>
+</div></section>
+
+<section class="buy band" id="buy"><div class="wrap">
+  <h2>How to buy</h2>
+  <div class="steps" id="steps"></div>
+  <div class="facts" id="facts"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <a class="logo" href="#top" style="color:#fff">$BRINK</a>
+</div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+  // ===== Fill these in at launch =====
+  const CA = '';            // token contract address on Robinhood Chain, e.g. '0xAbC...'
+  const BUY_URL = '';       // your token's page on Pons (copy it from the browser after launch)
+  const X_HANDLE = '';      // e.g. 'brinkonchain' (no @)
+  // ===================================
+
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const buyUrl=BUY_URL||'#buy';
+  document.querySelectorAll('[data-buy]').forEach(a=>a.href=buyUrl);
+  if(CA)document.getElementById('ca').textContent=CA;
+  const xl=document.getElementById('xlink');
+  const xl2=document.getElementById('xlink2');
+  if(X_HANDLE){xl2.href='https://x.com/'+encodeURIComponent(X_HANDLE);xl.href='https://x.com/'+encodeURIComponent(X_HANDLE);xl.textContent='@'+X_HANDLE}
+
+  const tickText='CHANCELLOR · BANKS · BAILOUT · <span style="color:#fff">BRINK</span> · BLOCK 0 · 03/JAN/2009 · ROBIN HOOD · ';
+  document.getElementById('tick').innerHTML=tickText.repeat(12);
+
+  const words=[['Chancellor','the old system'],['Banks','the old system'],['Bailout','the old system'],['Brink','the way out',1],['Robin Hood','takes it back',1]];
+  document.getElementById('words').innerHTML=words.map(w=>'<div class="word'+(w[2]?' hot':'')+'"><b>'+w[0]+'</b><span>'+w[1]+'</span></div>').join('');
+
+  const hl=s=>esc(s).replace(/brink/gi,m=>'<mark>'+m+'</mark>');
+  const clips=[
+    {i:'0',k:'Bitcoin block 0 · coinbase bytes',code:'...6f6e20 <mark>6272696e6b</mark> 206f66...\n...on <mark>brink</mark> of...',raw:1,u:'https://mempool.space/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f',l:'View block 0'},
+    {i:'T',k:'The Times · 3 January 2009 · front page',q:'Chancellor Alistair Darling on brink of second bailout for banks',u:'https://www.thetimes.co.uk/article/chancellor-alistair-darling-on-brink-of-second-bailout-for-banks-n9l382mn62h',l:'Read the article'},
+    {i:'{}',k:'Bitcoin Core source code · chainparams.cpp',code:'const char* pszTimestamp =\n  "The Times 03/Jan/2009 Chancellor\n   on <mark>brink</mark> of second bailout for banks";',raw:1,u:'https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp',l:'See the code'},
+    {i:'W',k:'Bitcoin Wiki · Genesis block',q:'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks',u:'https://en.bitcoin.it/wiki/Genesis_block',l:'Open the wiki'},
+    {i:'X',k:'Ledger on X',q:'Fun fact: Satoshi embedded the title of a London Times article, "Chancellor on Brink of Second Bailout for Banks" into the Genesis Block.',u:'https://x.com/Ledger/status/1852004804463108536',l:'View post'},
+    {i:'X',k:'Blockstream on X · 2022',q:'13 years ago these words were stamped in the Genesis block of the #Bitcoin blockchain: "Chancellor on Brink of Second Bailout for Banks"',u:'https://x.com/blockstream/status/1477925767375994881',l:'View post'},
+    {i:'X',k:'Cointelegraph on X · 2025',q:'On this day 16 years ago, Satoshi Nakamoto mined the "Genesis Block"... Within this historic block lies a message: "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks."',u:'https://x.com/Cointelegraph/status/1875259585004523621',l:'View post'},
+    {i:'▶',k:'CoinDesk · The Breakdown podcast',q:'13 Years On: The Meaning of "Chancellor on the Brink of Second Bailout for Banks"',u:'https://www.coindesk.com/podcasts/the-breakdown-with-nlw',l:'Find the episode'},
+    {i:'X',k:'Onramp on X · 2025',q:'16 years ago, Satoshi encoded "Chancellor on brink of second bailout for banks" into bitcoin\'s genesis block, at a time when "Eat Out from £5" was still a standard deal.',u:'https://x.com/OnrampBitcoin/status/1875195371716260317',l:'View post'},
+    {i:'X',k:'Fermat\'s Library on X · 2025',q:'16 years ago today, Satoshi Nakamoto mined the Bitcoin Genesis Block, embedding the message: \'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.\'',u:'https://x.com/fermatslibrary/status/1875468516498751714',l:'View post'}
+  ];
+  const rot=[-1.6,1.2,-.6,1.8,-1.2,.8,-1.8,1.4,-.4,1];
+  document.getElementById('board').innerHTML=clips.map((c,n)=>'<div class="clip" style="--r:'+rot[n%rot.length]+'deg"><div class="k"><i>'+esc(c.i)+'</i>'+esc(c.k)+'</div>'+(c.raw?'<div class="code">'+c.code+'</div>':'<q>'+hl(c.q)+'</q>')+'<a href="'+esc(c.u)+'" rel="noopener">'+esc(c.l)+' →</a></div>').join('');
+
+  const steps=[
+    ['Get a wallet','Use MetaMask or Rabby and add Robinhood Chain (chain ID 4663). Write your recovery phrase down offline.'],
+    ['Get ETH on Robinhood Chain','Gas and buys are paid in ETH. Bridge ETH to Robinhood Chain from Ethereum or another chain.'],
+    ['Open Pons','Use the Buy button here, or paste the contract address above into Pons search.'],
+    ['Swap for $BRINK','Connect your wallet, enter an amount of ETH, and confirm.']
+  ];
+  document.getElementById('steps').innerHTML=steps.map((s,i)=>'<div class="step"><b>'+(i+1)+'</b><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>').join('');
+  const facts=[['Ticker','$BRINK'],['Chain','Robinhood Chain'],['Launch','Pons fair launch'],['Liquidity','Locked by Pons']];
+  document.getElementById('facts').innerHTML=facts.map(f=>'<div><span>'+f[0]+'</span><strong>'+f[1]+'</strong></div>').join('');
+
+  const sc=document.getElementById('scene');
+  const fit=()=>{const r=sc.clientWidth/sc.clientHeight;const vw=Math.min(1600,900*r);const x=Math.max(0,Math.min(1600-vw,1188-vw*.6));sc.setAttribute('viewBox',x+' 0 '+vw+' 900')};
+  const sro=new ResizeObserver(fit);sro.observe(sc);fit();
+
+  const toast=document.getElementById('toast');let tm;
+  const show=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove('on'),1600)};
+  document.getElementById('copyca').addEventListener('click',async()=>{
+    if(!CA){show('Contract address drops at launch');return}
+    try{await navigator.clipboard.writeText(CA);show('Contract address copied')}catch(e){show('Copy blocked here. Select the address instead.')}
+  });
+}
+</script>
+</body>
+</html>
